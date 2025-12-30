@@ -17,7 +17,7 @@ This project presents a lightweight deep learning system for early detection of 
 
 Below are examples of some sample training images from the **PlantVillage** dataset used in this project.
 
-![Sample Training Images](../images/Sample_Training_Images.png)
+![Sample Training Images](/images/Sample_Training_Images.png)
 
 ---
 
