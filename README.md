@@ -17,7 +17,7 @@ This project presents a lightweight deep learning system for early detection of 
 
 Below are examples of some sample training images from the **PlantVillage** dataset used in this project.
 
-![Sample Training Images](images/Sample Training Images.png)
+![Sample Training Images](../images/Sample_Training_Images.png)
 
 ---
 
@@ -99,20 +99,20 @@ Transfer learning significantly outperformed training from scratch.
 ### Training Curves
 
 1. Scratch Model Training Curve:
-![Scratch Model Training Curve](images/Scratch Model Training Curve.png)
+![Scratch Model Training Curve](images/Scratch_Model_Training_Curve.png)
 
 2. Transfer Model Training Curve:
-![Transfer Learning Training Curve](images/Transfer Learning Training Curve.png)
+![Transfer Learning Training Curve](images/Transfer_Learning_Training_Curve.png)
 
 ### Confusion Matrix
 
 Transfer learning shows an almost perfect diagonal, indicating excellent class separation.
 
 1. Scratch Model Confusion Matrix:
-![Scratch Model Confusion Matrix](images/Scratch Confusion Matrix.png)
+![Scratch Model Confusion Matrix](images/Scratch_Confusion_Matrix.png)
 
 2. Transfer Model Confusion Matrix:
-![Transfer Learning Confusion Matrix](images/Transfer Learning Confusion Matrix.png)
+![Transfer Learning Confusion Matrix](images/Transfer_Learning_Confusion_Matrix.png)
 
 ---
 
